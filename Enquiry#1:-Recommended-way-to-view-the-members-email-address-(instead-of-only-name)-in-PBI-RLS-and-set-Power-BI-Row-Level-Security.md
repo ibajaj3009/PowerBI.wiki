@@ -1,4 +1,4 @@
-### 1.For Adding members: 
+### 1. For Adding members: 
 If you are trying to add group of users in dynamic role for row level security, this could be performed by adding security group and creating security group in O365 admin center. In this scenario, you can create security groups on O365 admin center: [Create, edit, or delete a security group in the Office 365 admin center](https://docs.microsoft.com/en-us/microsoft-365/admin/email/create-edit-or-delete-a-security-group?redirectSourcePath=%252fen-us%252farticle%252fCreate-edit-or-delete-a-security-group-in-the-Office-365-admin-center-55c96b32-e086-4c9e-948b-a018b44510cb&view=o365-worldwide). Then add all users into corresponding security group. You can use the following groups to set up row level security.
 
 •	Distribution Group
